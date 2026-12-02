@@ -32,6 +32,8 @@ explorá-la,cite a técnica correspondida MITRE ATT&CK  e reescreva o código
 corrigindo a falha de forma segura.
 
 <img width="667" height="473" alt="image" src="https://github.com/user-attachments/assets/be8b1839-f93d-45c6-8e36-016add0103c7" />
+---
+
 Com isso, ele nós dá o código corrigido. E assim nós vamos fazer o mesmo processo para analisar o código do código.
 python 
 import sqlite3
@@ -56,6 +58,8 @@ def fazer_login(usuario,senha):
 
 <img width="770" height="451" alt="image" src="https://github.com/user-attachments/assets/97209f9e-7347-4b16-99ae-392c54f4bc7b" />
 
+    ---
+    
     Então comecei a criação da pasta “vulnerability-analysis” onde criei o “README.md” e o “SKILL.md” e  codifiquei ambos .
     
 ##“README.md”
