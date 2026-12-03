@@ -77,4 +77,24 @@ Use esta skill quando o funcionário:
 
 ```
 
+# APP.py
+```bash
+import torch 
+
+def initialize_aplication():
+    print ("Initializing application...")
+
+    device = torch.device("cuda")
+    tensor = torch.tensor(10, device=device)
+
+    print ("GPU initialized sucessfully.")
+    print ("Application started.")
+
+
+if __name__ == "__main__":
+    initialize_aplication()
+```
+
+
+
 
