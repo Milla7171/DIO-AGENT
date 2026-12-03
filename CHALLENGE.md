@@ -17,10 +17,6 @@
     
 
 
-
-#  | Dentro do Hermes
-<img width="651" height="483" alt="image" src="https://github.com/user-attachments/assets/73b8afc1-8ef1-4aaa-8f93-3628dfd9b3b0" />
-
 #  | Criação da pasta "vunerability-analysis"
 <img width="1716" height="1030" alt="image" src="https://github.com/user-attachments/assets/c404a7c5-7778-4337-a9e9-3dd211bc6997" />
 
