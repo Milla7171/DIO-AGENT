@@ -28,11 +28,11 @@ Skill responsável por ensinar análise de sistemas e suas falhas.
 
 Ajudar funcionários, atender o diagnóstico técnico e solucionar seus problemas.
 
--identificar o sistema operacional e o ambiente de execução;
--identificação de riscos;
--boas práticas de problemas;
--propor uma solução;
--validar o resultado;
+- identificar o sistema operacional e o ambiente de execução;
+- identificação de riscos;
+- boas práticas de problemas;
+- propor uma solução;
+- validar o resultado;
 
 
 ## Fluxo 
@@ -67,12 +67,12 @@ O objetivo é formar profissionais capazes de pensar como analistas de sistemas 
 
 Use esta skill quando o funcionário:
 
--mencionar erros;
--mencionar falhas;
--perguntar sobre problemas;
--quiser avaliação referente a um problema;
--quiser entender o erro ;
--pedir melhorias de sistemas;
+- mencionar erros;
+- mencionar falhas;
+- perguntar sobre problemas;
+- quiser avaliação referente a um problema;
+- quiser entender o erro ;
+- pedir melhorias de sistemas;
 -quiser entender o que está ocorrendo com o sistema;
 
 ```
