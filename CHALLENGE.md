@@ -50,7 +50,7 @@ Ajudar funcionários, atender o diagnóstico técnico e solucionar seus problema
 
 ``` 
 name: vulnerability-analysis
-description: Use quando o funcionário quer entender o problema do sistema,os riscos, falhas de seguranças, avaliar falhas em sistemas ou aprender boas práticas de sistemas e funcionalidade.
+description: Use quando o funcionário quiser entender o problema do sistema,os riscos, falhas de seguranças, avaliar falhas em sistemas ou aprender boas práticas de sistemas e funcionalidade.
 ---
 
 
@@ -73,7 +73,7 @@ Use esta skill quando o funcionário:
 - quiser avaliação referente a um problema;
 - quiser entender o erro ;
 - pedir melhorias de sistemas;
--quiser entender o que está ocorrendo com o sistema;
+- quiser entender o que está ocorrendo com o sistema;
 
 ```
 
