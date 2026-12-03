@@ -157,7 +157,7 @@ Quando identificar perguntas relacionadas a problemas de sistemas:
 O objetivo é auxiliar funcionários  capazes de pensar como analistas de sistemas.
 ```
 
-## Dentro do "AGENTS.md". Adicionar o "Espeecialização em Sistema"
+## Dentro do "AGENTS.md". Adicionar o "Especialização em Sistema"
 ``` dash
 # Especialização em Sistema
 
