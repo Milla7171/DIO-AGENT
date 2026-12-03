@@ -95,11 +95,6 @@ if __name__ == "__main__":
     initialize_aplication()
 ```
 
-# Prompt
-```bash
-"Atue como um Especialista em Sistema.Leia o arquivo app.py nesta pasta.Identifique se existe algum problema de sistema,
- explique como o sistema operacional poderia encontrar o erro ,cita qual foi o erro e reescreva o código corrigindo de forma segura"
-```
 
 # Ensinando Fundamentos de Segurança ao IT SUPPORT AGENT 
 ```BASH
@@ -176,6 +171,12 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 -riscos;
 -falhas de sistemas;
 -análise do sistema;
+```
+# UTILIZANDO O IT SUPPORT AGENT
+# Prompt
+```bash
+"Atue como um Especialista em Sistema.Leia o arquivo app.py nesta pasta.Identifique se existe algum problema de sistema,
+ explique como o sistema operacional poderia encontrar o erro ,cita qual foi o erro e reescreva o código corrigindo de forma segura"
 ```
 
 
