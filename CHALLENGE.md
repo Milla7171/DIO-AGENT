@@ -1,6 +1,6 @@
 ## IDEA PRINCIPAL
 - Situação: uma empresa onde há muita demanda e precisa reduzir o tempo de atendimento dos funcionários.
-- Objetivo: automatizar os problemas técnicos para que a solução seja feita de maneira mais efetiva dentro dos ambientes corporativos.
+- Objetivo: Criar um auxiliar para os técnicos, automatizando os problemas técnicos para que a solução seja feita de maneira mais efetiva dentro dos ambientes corporativos.
 
 
 ## | PROJETO 
