@@ -95,6 +95,12 @@ if __name__ == "__main__":
     initialize_aplication()
 ```
 
+# Prompt
+```bash
+"Atue como um Especialista em Sistema.Leia o arquivo app.py nesta pasta.Identifique se existe algum problema de sistema,
+ explique como o sistema operacional poderia encontrar o erro ,cita qual foi o erro e reescreva o código corrigindo de forma segura"
+```
+
 
 
 
