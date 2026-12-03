@@ -141,7 +141,7 @@ Garantir que sistemas continuem funcionando
 - compreender todo o cenário;
 ```
 
-##  Dentro do "persona.md". Adicionar o "Especialização em Diagnośticos"
+##  Dentro do "persona.md". Adicionar o "Especialização em Diagnósticos"
 ``` dash
 # Especialização em Diagnośticos
 
