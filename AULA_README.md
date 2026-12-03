@@ -1,13 +1,16 @@
-# DIO-AGENT
+# PROJETO DA AULA 
+
+
+### DIO-AGENT
 Criando um agente auxiliar de multifunções
 
-## TRANSPORTAR OS ARQUIVOS
+## DOWNLOAD [HERMES + TRANSPORTE DE ARQUIVOS]
 
 Primeiramente, abaixei o Hermes e transportei todos os arquivos necessários do GitHub.
-<img width="1508" height="881" alt="image" src="https://github.com/user-attachments/assets/9ca8fdf5-5f0e-47c1-b2da-3a8e6998f46b" />
-### um exemplo real de uma falha de segurança
 
-Codifiquei então um formulário de login
+### Exemplo real de uma falha de segurança [app.py]
+
+```bash
 import sqlite3
 
 def fazer_login(usuario,senha):
@@ -25,16 +28,17 @@ def fazer_login(usuario,senha):
     else:
         return "Acesso Negado."
 
-   Então, inciamos o Hermes com o seu comando e pedimos para ele efetuar uma ação com um Prompt;     
+ ```        
+
+   # Pedi ao Hermes efetuar uma ação com um Prompt;    
+   ```
 "Atue como um Especialista em AppSec. Leia o arquivo app.py nesta pasta. Identi
 fique se existe uma vunerabilidade crítica, explique como um atacante poderia 
 explorá-la,cite a técnica correspondida MITRE ATT&CK  e reescreva o código 
 corrigindo a falha de forma segura.
-
-<img width="667" height="473" alt="image" src="https://github.com/user-attachments/assets/be8b1839-f93d-45c6-8e36-016add0103c7" />
----
-
-Com isso, ele nós dá o código corrigido. E assim nós vamos fazer o mesmo processo para analisar o código do código.
+```
+# Código corrigido 
+```bash
 python 
 import sqlite3
 import hashlib
@@ -51,25 +55,25 @@ def fazer_login(usuario,senha):
     resultado = cursor.fetchone()
     conexao.close()
 
-    return "Acesso Permitido!" if resultado else "Acesso Negado."
-
-    ##TESTE DO TESTE
-    "O arquivo app.py foi atualizado. Faça uma varredura e me confirmese a vulnerabilidade de SQL injection foi mitigada"
-
-<img width="770" height="451" alt="image" src="https://github.com/user-attachments/assets/97209f9e-7347-4b16-99ae-392c54f4bc7b" />
-
-    ---
+    return "Acesso Permitido!" if resultado else "Acesso Negado.
+```
     
-    Então comecei a criação da pasta “vulnerability-analysis” onde criei o “README.md” e o “SKILL.md” e  codifiquei ambos .
-    
-## “README.md”
+# TESTE DO TESTE
+```
+" O arquivo app.py foi atualizado. Faça uma varredura e me confirme a vulnerabilidade de SQL
+injection foi mitigada"
+``` 
+# PASTA "Vulnerability-analysis"
+
+### “README.md”
 <img width="1194" height="875" alt="image" src="https://github.com/user-attachments/assets/b0514d9e-0d5b-4739-99fa-b05e681f5803" />
 
-## “SKILL.md”
----
+### “SKILL.md”
+
+```
 name: vulnerability-analysis
 description: Use quando o estudante quer entender vulnerabilidades, riscos, falhas de seguranças, avaliar falhas em sistemas ou aprender boas práticas de proteção.
----
+
 
 
 # Skill: Análise de vulnerabilidade
@@ -78,7 +82,7 @@ Ajuda o estudante a entender conceitos de segurança, identificar riscos, avalia
 
 O objetivo é formar profissionais capazes de pensar como analistas de segurança, entendendo o impacto das vulnerabilidades e como preveni-las.
 
----
+
 
 
 # Quando usar 
@@ -93,13 +97,6 @@ Use esta skill quando o estudante:
 -pedir melhorias de segunrança;
 -quiser aprender análise defensiva;
 
-
-
-
-
-
-
----
 
 # Processo
 
@@ -263,7 +260,10 @@ precisamos descobrir e quais seriam as três primeiras verificações defensivas
 Explique o motivo de cada uma em linguagem simples.Não presuma que exista uma 
 vulnerabilidade e não execute nenhuma ação; quero entender o raciocínio primeiro.
 
-##Criei o “security-basics.md”
+```
+
+# Criei o “security-basics.md”
+```
 # Fundamentos de Segurança da Informação 
 
 ## Vunerabilidade 
@@ -304,7 +304,9 @@ Garantir que sistemas continuem funcionando
 - realizar bakups;
 - corrigir vulnerabilidades conhecidas.
 
- ##Adicionei dentro do “PERSONA”, habilidades de analistas de segurança.
+```
+ ## Adicionei dentro do “PERSONA”, habilidades de analistas de segurança.
+ ```
  # Especialização em Segurança 
 
 Além de mentor educacional, o agente possui conhecimento básico em Segurança da Informação.
@@ -317,8 +319,9 @@ Quando identificar perguntas relacionadas a segurança:
 -orienta boas práticas defensivas.
 
 O objetivo é formar profissionais capazes de pensar como analistas de segurança
-
-## E assim, adicionar dentro do arquivo “AGENTS.md”.
+```
+## Adicionar dentro do arquivo “AGENTS.md”.
+```
 # Especialização em Segurança 
 
 O agente possui habilidades relacionadas à segurança;
@@ -331,11 +334,10 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 -riscos;
 -falhas de segurança;
 -boas práticas;
--análise defensiva 
-<img width="775" height="462" alt="image" src="https://github.com/user-attachments/assets/07747469-af62-4dc8-a0b6-1fc82544f23a" />
+-análise defensiva
 
-## PENSAMENTO DE AGENTE ESPECIALIZADOS
-<img width="786" height="211" alt="image" src="https://github.com/user-attachments/assets/44276538-11ad-4e87-b11d-c6f9853fb265" />
+```
+
 
 ## PROMPT UTILIZADO NO HERMES
 "É um servidor meu, de laboratório,usado para hospedar um site de teste. Tenho
