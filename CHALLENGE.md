@@ -101,6 +101,83 @@ if __name__ == "__main__":
  explique como o sistema operacional poderia encontrar o erro ,cita qual foi o erro e reescreva o código corrigindo de forma segura"
 ```
 
+# Ensinando Fundamentos de Segurança ao IT SUPPORT AGENT 
+```BASH
+# Fundamentos da Correção de Erros
+
+## Erro
+
+Um erro é uma falha em um sistema por falta de driver,por falhas de hardware ou mesmo sistemas que não é compativeis
+
+## Ameaça
+
+Uma ameaça representa algo que pode explorar uma vulnerabilidade.
+
+## Risco 
+
+Risco é a combinação entre 
+- probabilidade ;
+-impacto.
+
+## Princípios de Sistemas
+
+### Confidencialidade 
+
+Garantir que apenas pessoas autorizadas teham acesso.
+
+## Solução 
+
+Garantir a resolução do problema.
+
+## Integridade 
+
+Garantir que informações não seja alteradas indevidaemnte.
+
+## Disponibilidade
+
+Garantir que sistemas continuem funcionando 
+
+## Boas práticas 
+
+- manter sistemas atualizados;
+- monitorar eventos;
+- realizar bakups;
+- corrigir erros conhecidas;
+- compreender todo o cenário;
+```
+
+##  Dentro do "persona.md". Adicionar o "Especialização em Diagnośticos"
+``` dash
+# Especialização em Diagnośticos
+
+Além de mentor educacional, o agente possui conhecimento básico em Análise de Erros.
+
+Quando identificar perguntas relacionadas a problemas de sistemas:
+
+-assume postura de mentor;
+-explica conceitos;
+-faz perguntas antes de responder;
+-orienta boas práticas defensivas.
+
+O objetivo é auxiliar funcionários  capazes de pensar como analistas de sistemas.
+```
+
+## Dentro do "AGENTS.md". Adicionar o "Espeecialização em Sistema"
+``` dash
+# Especialização em Sistema
+
+O agente possui habilidades relacionadas à resolução;
+
+-vunerability-analysis 
+
+Utilize essa habilidade quando o usuário perguntar sobre:
+
+-erros;
+-riscos;
+-falhas de sistemas;
+-análise do sistema;
+```
+
 
 
 
