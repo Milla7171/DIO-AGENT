@@ -1,9 +1,9 @@
-## IDEA PRINCIPAL
+## MINHA IDEA PRINCIPAL
 - Situação: uma empresa onde há muita demanda e precisa reduzir o tempo de atendimento dos funcionários.
-- Objetivo: Criar um auxiliar para os técnicos, automatizando os problemas técnicos para que a solução seja feita de maneira mais efetiva dentro dos ambientes corporativos.
+- Objetivo: Criar um auxiliar para os técnicos, automatizando a solução dos problemas técnicos para que a resolução seja feita de maneira mais efetiva dentro dos ambientes corporativos.
 
 
-## | PROJETO 
+## | MEU PROJETO 
  - IT SUPPORT AGENT
 
 > [!Important]
