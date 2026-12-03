@@ -1,7 +1,7 @@
 # DIO-AGENT
 Criando um agente auxiliar de multifunções
 
-##TRANSPORTAR OS ARQUIVOS
+## TRANSPORTAR OS ARQUIVOS
 
 Primeiramente, abaixei o Hermes e transportei todos os arquivos necessários do GitHub.
 <img width="1508" height="881" alt="image" src="https://github.com/user-attachments/assets/9ca8fdf5-5f0e-47c1-b2da-3a8e6998f46b" />
@@ -62,10 +62,10 @@ def fazer_login(usuario,senha):
     
     Então comecei a criação da pasta “vulnerability-analysis” onde criei o “README.md” e o “SKILL.md” e  codifiquei ambos .
     
-##“README.md”
+## “README.md”
 <img width="1194" height="875" alt="image" src="https://github.com/user-attachments/assets/b0514d9e-0d5b-4739-99fa-b05e681f5803" />
 
-##“SKILL.md”
+## “SKILL.md”
 ---
 name: vulnerability-analysis
 description: Use quando o estudante quer entender vulnerabilidades, riscos, falhas de seguranças, avaliar falhas em sistemas ou aprender boas práticas de proteção.
@@ -318,7 +318,7 @@ Quando identificar perguntas relacionadas a segurança:
 
 O objetivo é formar profissionais capazes de pensar como analistas de segurança
 
-##E assim, adicionar dentro do arquivo “AGENTS.md”.
+## E assim, adicionar dentro do arquivo “AGENTS.md”.
 # Especialização em Segurança 
 
 O agente possui habilidades relacionadas à segurança;
@@ -334,10 +334,10 @@ Utilize essa habilidade quando o usuário perguntar sobre:
 -análise defensiva 
 <img width="775" height="462" alt="image" src="https://github.com/user-attachments/assets/07747469-af62-4dc8-a0b6-1fc82544f23a" />
 
-##PENSAMENTO DE AGENTE ESPECIALIZADOS
+## PENSAMENTO DE AGENTE ESPECIALIZADOS
 <img width="786" height="211" alt="image" src="https://github.com/user-attachments/assets/44276538-11ad-4e87-b11d-c6f9853fb265" />
 
-##PROMPT UTILIZADO NO HERMES
+## PROMPT UTILIZADO NO HERMES
 "É um servidor meu, de laboratório,usado para hospedar um site de teste. Tenho
 acesso administrativo por SSH.Não recebi alertas nem observei comportamento 
 estranho; quero fazer uma avalição inicial. Sou iniciante em segurança.
