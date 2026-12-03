@@ -43,4 +43,4 @@ Ajudar funcionários, atender o diagnóstico técnico e solucionar seus problema
 4. Apresentar melhorias
 5. Ensinar prevenção
 6. Ensinar solução
-```bash
+
